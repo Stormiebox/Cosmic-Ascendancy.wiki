@@ -69,7 +69,3 @@ Players can construct the ultimate megastructure to anchor their empire: **The A
 - **Upgrades & Upkeep:** The beacon can be upgraded through 5 tiers, exponentially increasing the global stat buffs. However, higher tiers require massive, continuous upkeep costs of Credits, Avorion, and Ogonite.
 - **Default Design:** Founding a beacon automatically loads a customized, towering `.xml` megastructure design so players do not have to manually build their empire's capital from scratch.
 </details>
-
----
-
-*As of v3.0.0: The Ascendancy Beacon and Codex have been vastly expanded to deeply integrate with the Cosmic Vault's universal framework.*
