@@ -1,0 +1,75 @@
+# 🌌 Cosmic Ascendancy: A Player's Guide to the Eclipse Crisis
+
+Welcome to the **Cosmic Ascendancy** official player guide! This document breaks down the major endgame features introduced in this expansion, including the Eclipse Crisis, the Ascendancy Forge, and the mighty Ascendancy Beacon megastructure.
+
+---
+
+## 📑 Table of Contents
+- 🌑 The Eclipse Crisis
+- 🏰 Eclipse Citadels
+- 🛠️ The Ascendancy Forge
+- 🗼 The Ascendancy Beacon
+
+---
+
+## 🌑 The Eclipse Crisis
+<details>
+<summary><b>Click to expand</b></summary>
+
+The Eclipse is a hyper-advanced, hostile faction that dynamically targets sectors containing high player or AI faction value. Their ships are Jet-black monolithic structures accented by crimson energy fields.
+
+### ⚔️ Combat Mechanics
+- **Void Shields:** Incoming physical damage (Cannons, Bolters, Chainguns) is mitigated by 90%. You **must** use high-tier Energy, Antimatter, or Plasma weapons to strip their shields.
+- **Armor Plating:** Their base Hull HP is multiplied by 2.5x relative to vanilla ships of the same volume.
+- **Weaponry:** The Eclipse exclusively utilizes massive EMP lasers and high-velocity Plasma Artillery, making them incredibly lethal against your shields.
+
+### 🚨 Invasion Escalation
+1. **Scouting Phase:** Small, fast-moving Eclipse Interceptors arrive in a sector. If they are not destroyed within 5 minutes, they broadcast a beacon.
+2. **Assault Phase:** Once the beacon is active, a massive invasion fleet warps in (typically 1 Dreadnought, 3 Cruisers, and 5-8 Corvettes).
+3. **Eradication:** Eclipse fleets prioritize destroying Stations. Destroyed AI stations permanently drop local economic output, and destroyed Player stations are permanently lost!
+</details>
+
+## 🏰 Eclipse Citadels
+<details>
+<summary><b>Click to expand</b></summary>
+
+When an Eclipse invasion is overwhelmingly successful, they will permanently occupy the sector and construct a massive Citadel.
+
+### ⚙️ Mechanics
+- **The Lockdown Matrix:** Citadels generate a sector-wide interdiction field. Ships cannot jump out of a Citadel sector unless the Citadel is destroyed.
+- **Siege Scale:** Citadels have 250,000,000 base HP (scaling with difficulty) and are surrounded by 4 orbital defense platforms. 
+- **Loot & Rewards:** Destroying a Citadel guarantees a drop of 1-3 Legendary subsystems, massive quantities of Avorion ore, and unique crafting materials for the Ascendancy Forge.
+- **Suppression Field:** Destroying a Citadel halts all Eclipse invasions within a 15-sector radius for exactly 6 real-time hours.
+</details>
+
+## 🛠️ The Ascendancy Forge
+<details>
+<summary><b>Click to expand</b></summary>
+
+To combat the Eclipse, you must locate and utilize the Ascendancy Forge to craft gear that pushes past Avorion's native limits.
+
+### ⚙️ Mechanics
+- **Unlock Requirements:** The Forge is discovered at the climax of the main storyline. It requires the manual insertion of a "Guardian Core" (dropped by the Wormhole Guardian) into the primary reactor to power it on.
+- **Base Crafting Cost:** 50,000,000 Credits, 250,000 Avorion, and 150,000 Ogonite.
+- **The Sacrifice System:** When initiating a craft, you must sacrifice existing Legendary or Exotic subsystems as Catalysts.
+  - Sacrificing 1 Legendary grants a 20% success rate. 
+  - Sacrificing 5 Legendaries guarantees a 100% success rate.
+- **Failure:** If the craft fails, the sacrificed subsystems and half the raw materials are destroyed, but you receive "Ascendant Scrap" which slightly boosts the success rate of your next attempt.
+</details>
+
+## 🗼 The Ascendancy Beacon
+<details>
+<summary><b>Click to expand</b></summary>
+
+Players can construct the ultimate megastructure to anchor their empire: **The Ascendancy Beacon**.
+
+### ⚙️ Mechanics
+- **Permanent Sector Simulation:** A sector containing an active Ascendancy Beacon is simulated 24/7, even if no players are online.
+- **Global Buffs:** The beacon applies a permanent, massive stat multiplier to all ships in the player's fleet across the entire galaxy.
+- **Upgrades & Upkeep:** The beacon can be upgraded through 5 tiers, exponentially increasing the global stat buffs. However, higher tiers require massive, continuous upkeep costs of Credits, Avorion, and Ogonite.
+- **Default Design:** Founding a beacon automatically loads a customized, towering `.xml` megastructure design so players do not have to manually build their empire's capital from scratch.
+</details>
+
+---
+
+*As of v3.0.0: The Ascendancy Beacon and Codex have been vastly expanded to deeply integrate with the Cosmic Vault's universal framework.*
