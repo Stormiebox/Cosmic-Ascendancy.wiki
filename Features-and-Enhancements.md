@@ -168,7 +168,7 @@ When an Eclipse Citadel is established or destroyed, it heavily impacts the fact
 ### ⚔️ Cosmic War
 If the Eclipse invades a sector owned by a warring AI faction, those factions will temporarily suspend their War Heat generation and attempt to defend the sector together before resuming hostilities.
 
-### 📖 Cosmic Codex (New in Audit 3.0!)
+### 📖 Cosmic Codex
 All deep lore regarding the Eclipse origins, detailed crafting recipes for the Ascendancy Forge, and real-time tracking of known Citadel locations are fully integrated into the in-game **Cosmic Codex**. The Codex updates dynamically as you progress through the main storyline!
 
 ### 🔒 Network Safety & Anti-Cheat
