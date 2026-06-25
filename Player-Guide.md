@@ -131,7 +131,7 @@ Players can construct the ultimate megastructure to anchor their empire: **The A
 
 ---
 
-*As of v3.0.0: The Ascendancy Beacon and Codex have been vastly expanded to deeply integrate with the Cosmic Vault's universal framework.*
+*v1.0.0: The Ascendancy Beacon and Codex have been vastly expanded to deeply integrate with the Cosmic Vault's universal framework.*
 
 ### Defeating Nemeses
 When facing an Eclipse Dread-Lord, you must coordinate your firepower.
