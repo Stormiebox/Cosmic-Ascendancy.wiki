@@ -7,6 +7,8 @@ Welcome to the **Cosmic Ascendancy** official player guide! This document breaks
 ## 📑 Table of Contents
 - 🌑 The Eclipse Crisis
 - 🏰 Eclipse Citadels
+- 📈 Dynamic Faction Expansion
+- 👑 The Fallen Empire Awakening
 - 🛠️ The Ascendancy Forge
 - 🗼 The Ascendancy Beacon
 
@@ -23,6 +25,35 @@ The Eclipse is a hyper-advanced, hostile faction that dynamically targets sector
 - **Armor Plating:** Their base Hull HP is multiplied by 2.5x relative to vanilla ships of the same volume.
 - **Weaponry:** The Eclipse exclusively utilizes massive EMP lasers and high-velocity Plasma Artillery, making them incredibly lethal against your shields.
 
+### 🌌 Ancient Eclipse Abilities
+To make the faction feel uniquely terrifying, the Eclipse possess 5 devastating ancient mechanics distributed across their classes:
+- **Dark Matter Blink (All Ships):** Upon taking 15% burst damage within 1 second, the ship will violently blink 5-10km away to escape, leaving behind a Void Rift (cooldown: 30s).
+- **Ethereal Phase-Shift (Interceptors & Phantoms):** Slippery vanguards will instantly phase out of reality for 4 seconds upon shield break, becoming an invincible void-shadow to reposition.
+- **Adaptive Resistance (Defilers & Artillery):** These heavy combatants analyze incoming fire; taking 5% Hull damage from a specific element (e.g., Plasma) triggers a 75% resistance to that element for 15 seconds!
+- **Void Siphon Aura (Carriers, Cruisers, Dreadnoughts, Juggernauts):** Massive command ships constantly project a 3km devouring aura, draining 2% of the shield capacity of all nearby player ships per second to heal themselves.
+- **Singularity Implosion (All Large Capital Ships):** Upon death, these gargantuan reactors collapse. After a 3-second warning, they violently detonate, dealing 50,000 true-damage to everything within 3km!
+
+### 🚨 The World-Eater Doomsday Event
+Every 2 to 3 hours, the Eclipse will launch a **World-Eater** (a massively scaled Juggernaut) at a populated player sector.
+- A **15-minute countdown** will broadcast across the Galactic News Network.
+- **Royal Escort Fleet:** The World-Eater does not travel alone. It arrives with a massive Royal Escort Fleet composed of Carriers, Artillery, Defilers, and Interceptors to protect it from player swarms.
+- **Apocalyptic Durability:** The World-Eater's physical volume has been dynamically scaled up by a factor of 5.0, resulting in a 125x increase to its native Hull HP!
+- **The Boss Encounter:** Unlike lesser Eclipse ships, the World-Eater relies purely on its colossal Hull and dynamic mechanics:
+  - **Anchor Pylon Tethers:** Upon spawning, the World-Eater summons 4 Eclipse Juggernauts. Until all 4 are destroyed, the boss remains 100% invincible, visually tethered to them by massive purple lasers.
+  - **Quantum EMP Hazards:** Periodically targets a random player with a massive cyan glow. After 3 seconds, an EMP erupts, instantly stripping 100% of their shields and inflicting catastrophic energy damage.
+  - **Gravity Anomaly Hazards:** Periodically spawns a dark purple Black Hole at a player's location. This anomaly actively pulls all player ships towards the center using physical constraints, inflicting crushing hull damage over time!
+  - **The 6-Phase Gauntlet:** As its massive hull is chipped away, it triggers global desperation mechanics:
+    - **80% HP:** Spawns 5 Defiler Escorts.
+    - **70% HP:** Emits a global EMP pulse, instantly stripping 50% of the shield capacity from all players in the sector.
+    - **60% HP:** Deploys 4 Eclipse Assassin Hunter-Killers.
+    - **50% HP:** Blinks randomly to a distant location and initiates emergency repairs, healing up to 10% of its Max Hull.
+    - **35% HP:** Blinks again, unleashes a second global EMP, and enters an Enraged state (+50% Fire Rate, +50% Global Damage) until destroyed!
+- If the World-Eater is not destroyed in 15 minutes, the entire sector is atomically wiped. All non-player entities are deleted, players are reduced to 1 HP, and the sector falls permanently to Eclipse control.
+
+### 📡 The Summoning Beacon
+If you are prepared to face the ultimate threat on your own terms, you can forcefully summon the World-Eater!
+- **Raid Summoning:** Jettisoning an **Eclipse Datacore** from your cargo hold into space acts as a quantum beacon. If there are no other Eclipse ships currently in the sector, the datacore will violently collapse, tearing open a hyperspace rift and instantly summoning the **Eclipse World-Eater**!
+
 ### 🚨 Invasion Escalation
 1. **Scouting Phase:** Small, fast-moving Eclipse Interceptors arrive in a sector. If they are not destroyed within 5 minutes, they broadcast a beacon.
 2. **Assault Phase:** Once the beacon is active, a massive invasion fleet warps in (typically 1 Dreadnought, 3 Cruisers, and 5-8 Corvettes).
@@ -37,9 +68,29 @@ When an Eclipse invasion is overwhelmingly successful, they will permanently occ
 
 ### ⚙️ Mechanics
 - **The Lockdown Matrix:** Citadels generate a sector-wide interdiction field. Ships cannot jump out of a Citadel sector unless the Citadel is destroyed.
-- **Siege Scale:** Citadels have 250,000,000 base HP (scaling with difficulty) and are surrounded by 4 orbital defense platforms. 
+- **Siege Scale:** Citadels have 250,000,000 base HP (scaling with difficulty) and are surrounded by 4 orbital defense platforms.
 - **Loot & Rewards:** Destroying a Citadel guarantees a drop of 1-3 Legendary subsystems, massive quantities of Avorion ore, and unique crafting materials for the Ascendancy Forge.
 - **Suppression Field:** Destroying a Citadel halts all Eclipse invasions within a 15-sector radius for exactly 6 real-time hours.
+</details>
+
+## 📈 Dynamic Faction Expansion
+<details>
+<summary><b>Click to expand</b></summary>
+
+Vanilla Avorion features a static map. With Cosmic Ascendancy, **civilized AI factions** and **Pirates** will slowly and naturally expand their borders over time.
+- **Organic Growth:** Civilized factions will trace outward from their home sectors to claim contiguous empty sectors, spawning new space stations and officially annexing the territory.
+- **Pirate Bases:** Deep space is no longer permanently safe. Pirates will occasionally establish Smuggler's Hideouts and Pirate Shipyards in completely uncharted systems.
+- **News Alerts:** All major territorial expansions are broadcast live via the Cosmic Chronicles News Network.
+</details>
+
+## 👑 The Fallen Empire Awakening
+<details>
+<summary><b>Click to expand</b></summary>
+
+If the Eclipse is allowed to conquer or annihilate 10 sectors unchecked, they will evolve into a **Fallen Empire**.
+- **Crusades:** They will cease random border skirmishes and instead systematically launch massive Crusades to hunt down and eradicate major AI Faction Capitals.
+- **Dark Matter Fog:** During an invasion, the Eclipse will blanket the sector in a suffocating Dark Matter Fog, physically cutting defender radar and jump capabilities in half.
+- **Technological Superiority:** Eclipse forces are completely immune to all natural Subspace Weather (Ion Storms, Solar Flares).
 </details>
 
 ## 🛠️ The Ascendancy Forge
@@ -49,12 +100,18 @@ When an Eclipse invasion is overwhelmingly successful, they will permanently occ
 To combat the Eclipse, you must locate and utilize the Ascendancy Forge to craft gear that pushes past Avorion's native limits.
 
 ### ⚙️ Mechanics
-- **Unlock Requirements:** The Forge is discovered at the climax of the main storyline. It requires the manual insertion of a "Guardian Core" (dropped by the Wormhole Guardian) into the primary reactor to power it on.
-- **Base Crafting Cost:** 50,000,000 Credits, 250,000 Avorion, and 150,000 Ogonite.
+- **Unlock Requirements:** The Forge is discovered at the climax of the main storyline.
+- **Base Crafting Cost:** 1,000,000,000 Credits and a variable amount of **Ascendant Matter**.
+- **Global Ascendancy Matrix:** You can submit **Eclipse Datacores** (dropped by Eclipse Juggernauts) to the Forge. Decrypting a datacore permanently raises your Global Ascendancy Tier, granting a stacking +15% Shields, +20% Shield Recharge, and +10% Hyperspace Cooldown to all ships in your fleet!
 - **The Sacrifice System:** When initiating a craft, you must sacrifice existing Legendary or Exotic subsystems as Catalysts.
-  - Sacrificing 1 Legendary grants a 20% success rate. 
+  - Sacrificing 1 Legendary grants a 20% success rate.
   - Sacrificing 5 Legendaries guarantees a 100% success rate.
 - **Failure:** If the craft fails, the sacrificed subsystems and half the raw materials are destroyed, but you receive "Ascendant Scrap" which slightly boosts the success rate of your next attempt.
+
+### 🏭 Resource Procurement & Factory Overdrive
+To fuel the Ascendancy Forge, you will need massive quantities of **Ascendant Matter**.
+- **Eclipse Drops:** Ascendant Matter is a highly condensed energy resource found only within the dark reactors of Eclipse vessels. Destroying normal Eclipse ships has a chance to drop small quantities, while obliterating the World-Eater guarantees massive yields of Ascendant Matter.
+- **Ascendant Overdrive:** As a late-game economic sink, players can approach any factory they own and interact with it to feed it 50 Ascendant Matter. This activates "Ascendant Overdrive", tripling (3.0x) the station's production capacity for 1 real-time hour!
 </details>
 
 ## 🗼 The Ascendancy Beacon
@@ -67,5 +124,19 @@ Players can construct the ultimate megastructure to anchor their empire: **The A
 - **Permanent Sector Simulation:** A sector containing an active Ascendancy Beacon is simulated 24/7, even if no players are online.
 - **Global Buffs:** The beacon applies a permanent, massive stat multiplier to all ships in the player's fleet across the entire galaxy.
 - **Upgrades & Upkeep:** The beacon can be upgraded through 5 tiers, exponentially increasing the global stat buffs. However, higher tiers require massive, continuous upkeep costs of Credits, Avorion, and Ogonite.
+- **Passive Real-Estate Income:** Beacons automatically tax all passing AI-controlled freighters. This passive income is dynamically scaled by the War Heat of the passing faction (factions actively at war will pay a 50% premium for safe passage through your heavily defended capital!).
+- **Treasury Payouts:** To prevent endless notification spam from freighters constantly passing through your capital, the Beacon safely stores all collected tolls in its internal treasury and pays out a single lump-sum to your faction every 45 minutes (synced with the Upkeep cycle).
 - **Default Design:** Founding a beacon automatically loads a customized, towering `.xml` megastructure design so players do not have to manually build their empire's capital from scratch.
 </details>
+
+---
+
+*As of v3.0.0: The Ascendancy Beacon and Codex have been vastly expanded to deeply integrate with the Cosmic Vault's universal framework.*
+
+### Defeating Nemeses
+When facing an Eclipse Dread-Lord, you must coordinate your firepower.
+- **Damage Gate:** Dread-Lords have an advanced Damage Gate that limits any single instance of damage to a maximum of 8% of their total Hull or Shields, preventing them from being instantly one-shot by god-tier weapons.
+- **Adaptive Resistance:** Do not rely on a single weapon type! Dread-Lords engage "Nemesis Protocols", generating a flawless 90% elemental resistance shield against specific damage types (Physical, Plasma, Antimatter, Electric). If an Eclipse Dread-Lord escapes, it will return highly resistant to whatever you just used against it!
+
+### Automating Defense
+Build Ascendant Gateways in your core sectors to automatically summon allied defense fleets when you are offline.
