@@ -11,6 +11,7 @@ Welcome to the **Cosmic Ascendancy** official player guide! This document breaks
 - 👑 The Fallen Empire Awakening
 - 🛠️ The Ascendancy Forge
 - 🗼 The Ascendancy Beacon
+- 🌌 Cosmic Vault Synergy
 
 ---
 
@@ -34,7 +35,7 @@ To make the faction feel uniquely terrifying, the Eclipse possess 5 devastating 
 - **Singularity Implosion (All Large Capital Ships):** Upon death, these gargantuan reactors collapse. After a 3-second warning, they violently detonate, dealing 50,000 true-damage to everything within 3km!
 
 ### 🚨 The World-Eater Doomsday Event
-Every 2 to 3 hours, the Eclipse will launch a **World-Eater** (a massively scaled Juggernaut) at a populated player sector.
+Every 2 to 3 hours of active playtime, the Eclipse will launch a **World-Eater** (a massively scaled Juggernaut) at a populated player sector. The global timer for this event **automatically pauses** if there are no players online, protecting dedicated servers.
 - A **15-minute countdown** will broadcast across the Galactic News Network.
 - **Royal Escort Fleet:** The World-Eater does not travel alone. It arrives with a massive Royal Escort Fleet composed of Carriers, Artillery, Defilers, and Interceptors to protect it from player swarms.
 - **Apocalyptic Durability:** The World-Eater's physical volume has been dynamically scaled up by a factor of 5.0, resulting in a 125x increase to its native Hull HP!
@@ -70,7 +71,7 @@ When an Eclipse invasion is overwhelmingly successful, they will permanently occ
 - **The Lockdown Matrix:** Citadels generate a sector-wide interdiction field. Ships cannot jump out of a Citadel sector unless the Citadel is destroyed.
 - **Siege Scale:** Citadels have 250,000,000 base HP (scaling with difficulty) and are surrounded by 4 orbital defense platforms.
 - **Loot & Rewards:** Destroying a Citadel guarantees a drop of 1-3 Legendary subsystems, massive quantities of Avorion ore, and unique crafting materials for the Ascendancy Forge.
-- **Suppression Field:** Destroying a Citadel halts all Eclipse invasions within a 15-sector radius for exactly 6 real-time hours.
+- **Suppression Field:** Destroying a Citadel dynamically halts all Eclipse invasions within a 15-sector radius. The suppression lasts for a base of 6 real-time hours, plus an additional 2 hours for every 10 sectors the Eclipse currently own.
 </details>
 
 ## 📈 Dynamic Faction Expansion
@@ -87,7 +88,7 @@ Vanilla Avorion features a static map. With Cosmic Ascendancy, **civilized AI fa
 <details>
 <summary><b>Click to expand</b></summary>
 
-If the Eclipse is allowed to conquer or annihilate 10 sectors unchecked, they will evolve into a **Fallen Empire**.
+If the Eclipse is allowed to conquer or annihilate 75 sectors unchecked, they will evolve into a **Fallen Empire**.
 - **Crusades:** They will cease random border skirmishes and instead systematically launch massive Crusades to hunt down and eradicate major AI Faction Capitals.
 - **Dark Matter Fog:** During an invasion, the Eclipse will blanket the sector in a suffocating Dark Matter Fog, physically cutting defender radar and jump capabilities in half.
 - **Technological Superiority:** Eclipse forces are completely immune to all natural Subspace Weather (Ion Storms, Solar Flares).
@@ -101,12 +102,13 @@ To combat the Eclipse, you must locate and utilize the Ascendancy Forge to craft
 
 ### ⚙️ Mechanics
 - **Unlock Requirements:** The Forge is discovered at the climax of the main storyline.
-- **Base Crafting Cost:** 1,000,000,000 Credits and a variable amount of **Ascendant Matter**.
+- **Base Crafting Cost:** Scales up to 300,000,000 Credits, 3,000,000 Avorion, and 25-50 **Ascendant Matter**.
 - **Global Ascendancy Matrix:** You can submit **Eclipse Datacores** (dropped by Eclipse Juggernauts) to the Forge. Decrypting a datacore permanently raises your Global Ascendancy Tier, granting a stacking +15% Shields, +20% Shield Recharge, and +10% Hyperspace Cooldown to all ships in your fleet!
 - **The Sacrifice System:** When initiating a craft, you must sacrifice existing Legendary or Exotic subsystems as Catalysts.
   - Sacrificing 1 Legendary grants a 20% success rate.
+  - Sacrificing 1 Exotic grants a 10% success rate.
   - Sacrificing 5 Legendaries guarantees a 100% success rate.
-- **Failure:** If the craft fails, the sacrificed subsystems and half the raw materials are destroyed, but you receive "Ascendant Scrap" which slightly boosts the success rate of your next attempt.
+- **Failure:** If the craft fails, the sacrificed subsystems and raw materials are destroyed, but you receive "Ascendant Scrap" which is highly sought after and can be sold to underground tech brokers for massive profit.
 
 ### 🏭 Resource Procurement & Factory Overdrive
 To fuel the Ascendancy Forge, you will need massive quantities of **Ascendant Matter**.
@@ -126,12 +128,13 @@ Players can construct the ultimate megastructure to anchor their empire: **The A
 - **Upgrades & Upkeep:** The beacon can be upgraded through 5 tiers, exponentially increasing the global stat buffs. However, higher tiers require massive, continuous upkeep costs of Credits, Avorion, and Ogonite.
 - **Passive Real-Estate Income:** Beacons automatically tax all passing AI-controlled freighters. This passive income is dynamically scaled by the War Heat of the passing faction (factions actively at war will pay a 50% premium for safe passage through your heavily defended capital!).
 - **Treasury Payouts:** To prevent endless notification spam from freighters constantly passing through your capital, the Beacon safely stores all collected tolls in its internal treasury and pays out a single lump-sum to your faction every 45 minutes (synced with the Upkeep cycle).
-- **Default Design:** Founding a beacon automatically loads a customized, towering `.xml` megastructure design so players do not have to manually build their empire's capital from scratch.
+- **Default Design:** Will follow Avorion standard mode of building a station. Allowing players to select `Ascendancy Beacon` as an option if they have it unlocked plus resources.
+
 </details>
 
 ---
 
-*v1.0.0: The Ascendancy Beacon and Codex have been vastly expanded to deeply integrate with the Cosmic Vault's universal framework.*
+*As of v3.0.0: The Ascendancy Beacon and Codex have been vastly expanded to deeply integrate with the Cosmic Vault's universal framework.*
 
 ### Defeating Nemeses
 When facing an Eclipse Dread-Lord, you must coordinate your firepower.
@@ -140,3 +143,17 @@ When facing an Eclipse Dread-Lord, you must coordinate your firepower.
 
 ### Automating Defense
 Build Ascendant Gateways in your core sectors to automatically summon allied defense fleets when you are offline.
+
+## 🌌 Cosmic Vault Synergy
+- **Dead Empire Filter:** The Eclipse Conquest Engine strictly filters out destroyed empires, preventing crusades from glitching and targeting wiped out factions.
+- **Post-Boss Anomalies:** Upon destroying the Eclipse World-Eater, the game natively spawns a massive, persistent PrecursorWreck anomaly for exploration and salvaging.
+
+## Synergy Update
+- **Eclipse Contraband**: Eclipse Tech is highly valued by smugglers, offering a 3x payout at Smuggler's Markets (Overhaul).
+- **Corrupted Nodes**: Eclipse territories corrupt data caches, doubling their loot but spawning terrifying ambushes (Chronicles).
+- **Relentless Expansion**: Eclipse AI is now inherently Imperialist and Vengeful. They will expand rapidly and refuse all ceasefires (War).
+- **Hazard Immunity**: Eclipse Dreadnoughts are immune to Cosmic Vault weather hazards (Solar Flares/Ion Storms).
+
+
+## [New] Rift DLC Interoperability
+- **Eclipse Rift Spillage:** Eclipse Invasions now have a 10% chance to destabilize local space, tearing a massive subspace rift that drains sector shields. You must destroy the Eclipse Rift Stabilizer to close the tear and end the hazard.
