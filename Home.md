@@ -1,6 +1,14 @@
-<img width="1200" height="400" alt="GitHubWiki_CA_Thumb" src="https://github.com/user-attachments/assets/48158eb9-60ff-470e-a91e-a0dc21fdbbc4" />
+<img width="1200" height="400" alt="GitHubWiki_CA_Thumb2" src="https://github.com/user-attachments/assets/e9c3554c-54be-4f05-a1b9-f77ca7794468" />
 
-Welcome to the Cosmic-Ascendancy wiki!
+# Welcome to the Cosmic Ascendancy Wiki
 
-Work In Progress Wiki Home Page.
-Will be filled with correct content soon!
+Welcome to the official documentation for **Cosmic Ascendancy**! 
+
+### 📖 Wiki Contents
+* **[Cosmic Ascendancy Lorebook](https://github.com/Stormiebox/Cosmic-Ascendancy/wiki/Cosmic-Ascendancy-Lorebook):** The complete lore for Cosmic Ascendancy!
+* **[Features & Enhancements](https://github.com/Stormiebox/Cosmic-Ascendancy/wiki):** The complete, unabridged breakdown of every system and feature by this mod.
+* **[Player Guide](https://github.com/Stormiebox/Cosmic-Ascendancy/wiki/Player-Guide):** A non-technical, plain-English guide designed to help players understand and immediately utilize the new mechanics.
+* **[Installation & Compatibility](https://github.com/Stormiebox/Cosmic-Ascendancy):** Guidelines on new save requirements and design principles (Redirects to the main repository page).
+* **[Steam Workshop Page](https://steamcommunity.com/workshop/filedetails/?id=2853094603):** Head back to Steam to subscribe, read user discussions, or report bugs. 
+---
+###### *The Cosmic Series is actively developed to bring thoughtful, optimized life to the Avorion universe. If you enjoy the mod, consider [supporting my work on Ko-Fi](https://ko-fi.com/stormboxoriginal) or leaving a rating on the [Steam Workshop Collection](https://steamcommunity.com/sharedfiles/filedetails/?id=2853094603).*
