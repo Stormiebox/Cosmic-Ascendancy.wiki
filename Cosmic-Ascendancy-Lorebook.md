@@ -1,5 +1,7 @@
 # 📖 The Ascendancy Archives: A Cosmic Ascendancy Lorebook
 
+[![Cosmic Ascendancy Theme](https://img.youtube.com/vi/tlGy6oqTJqo/hqdefault.jpg)](https://youtu.be/tlGy6oqTJqo)
+
 *Welcome, Commander. The information contained herein is classified, compiled from fragmented data-crystals, ancient distress signals, and the harrowing testimonies of survivors. It tells the story of our galaxy's greatest sacrifice, its darkest hour, and the dawn of a new, terrifying age.*
 
 ---
