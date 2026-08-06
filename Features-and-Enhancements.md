@@ -77,16 +77,18 @@ If an Eclipse Dread-Lord drops below 5% HP, it will retreat. It remembers the da
 A global crisis managed by the galaxy engine.
 
 - **The Trigger:** Every 2-3 hours of active playtime, a random populated player sector is targeted. The timer **automatically pauses** if no players are online, protecting 24/7 dedicated servers from being wiped while the server is empty.
-- **The Threat:** A World-Eater Juggernaut (`5x` scaled volume, `125x` Hull Mass, `-90%` Speed) spawns 15,000 km away. Unlike lesser Eclipse ships, the World-Eater relies purely on its colossal Hull and dynamic mechanics:
+- **The Threat:** A World-Eater Juggernaut (5.9 kilometers long, `125x` Hull Mass, `-90%` Speed) spawns 15,000 km away. Unlike lesser Eclipse ships, the World-Eater relies purely on its colossal Hull and dynamic mechanics:
   - **⛓️ Anchor Pylon Tethers:** Upon spawning, the World-Eater summons 4 Eclipse Juggernauts. Until all 4 are destroyed, the boss remains **100% invincible**, visually tethered to them by massive purple lasers.
+  - **Nemesis Protocol:** The boss dynamically scans incoming DPS. If it takes overwhelming burst damage, the Nemesis Protocol engages, reducing all incoming damage by 90% dynamically to prevent players from instantly deleting it.
+  - **World-Breaker Laser:** The boss is armed with a colossal coaxial laser capable of obliterating anything caught in its 15km path.
   - **⚡ Quantum EMP:** Periodically targets a random player with a massive cyan glow. After 3 seconds, an EMP erupts, instantly stripping 100% of their shields and inflicting catastrophic energy damage.
-  - **⚫ Gravity Anomaly:** Periodically spawns a dark purple Black Hole at a player's location. This actively pulls all player ships towards the center using physical constraints, inflicting crushing hull damage over time!
+  - **⚫ Gravity Anomaly:** Periodically spawns a dark purple Black Hole at a player's location. This actively pulls all player ships towards the center using physical constraints, crippling velocity and trapping you in the blast zone!
   - **💥 The 6-Phase Gauntlet:** As its massive hull is chipped away, it triggers global desperation mechanics:
     - **80% HP:** Spawns 5 Defiler Escorts.
     - **70% HP:** Emits a global EMP pulse, instantly stripping 50% of the shield capacity from all players in the sector.
     - **60% HP:** Deploys 4 Eclipse Assassin Hunter-Killers.
     - **50% HP:** Blinks randomly to a distant location and initiates emergency repairs, healing up to 10% of its Max Hull.
-    - **35% HP:** Blinks again, unleashes a second global EMP, and enters an **Enraged state** (+50% Fire Rate, +50% Global Damage) until destroyed!
+    - **35% HP:** Blinks again, unleashes a second global EMP, and enters an **Enraged state** (+50% Fire Rate, +50% Global Damage) and projects a 15km sector-wide Dark Matter Aura that continuously drains Hull integrity from all hostile ships caught within it!
 - **The Outcome:** If not destroyed within 15 minutes, the sector is completely wiped (all stations/AI ships deleted, player ships set to 1 HP) and ownership transfers to The Eclipse.
 - **💰 Loot:** Successfully destroying the World-Eater yields an enormous amount of **Ascendant Matter** and high-tier subsystems.
 
@@ -103,11 +105,34 @@ If you are prepared to face the ultimate threat on your own terms, you can force
 
 When an invasion is overwhelmingly successful, the Eclipse will permanently occupy the sector and construct a **Citadel**.
 
+
+### ⚔️ Eclipse Combat Classes & Abilities
+- **Void Siphons:** Emitters projecting a massive **15km** radius field. If your shields drop to 0 within this field, the Siphon will aggressively drain your Hull (0.5% max hull per tick) to repair itself.
+- **Singularity Collapse (Dreadnoughts/Carriers):** When their core detonates upon death, it triggers a massive **15km** implosion dealing 250,000 true damage. During its 3-second windup, the core creates a **Gravity Well** that physically sucks all nearby ships toward the epicenter.
+- **Ethereal Phase Shifts (Phantoms/Interceptors):** Upon losing shields, they enter a 4-second invincible Phase Shift and actively **regenerate 25% of their Max Shields** while phased.
+- **Adaptive Memory (Defilers):** Their adaptive armor grants compounding resistance to elemental damage types, but the memory **safely decays** if they aren't hit by that element for 3 seconds.
+
 ### ⚙️ Mechanics
 - 🚫 **The Lockdown Matrix:** Citadels generate a sector-wide interdiction field. Ships cannot jump *out* of a Citadel sector unless the Citadel is destroyed.
 - 💣 **Siege Scale:** Citadels have `250,000,000` base HP (scaling with difficulty) and are surrounded by 4 orbital defense platforms.
 - 💰 **Loot & Rewards:** Destroying a Citadel guarantees a drop of 1-3 **Legendary** subsystems, massive quantities of Avorion ore, and unique crafting materials for the Ascendancy Forge.
 - ⏳ **Suppression Field:** Destroying a Citadel dynamically halts all Eclipse invasions within a 15-sector radius. The suppression lasts for a base of 6 real-time hours, plus an additional 2 hours for every 10 sectors the Eclipse currently own.
+</details>
+
+---
+
+
+## The World Eater (Endgame Raid Boss)
+<details>
+<summary><b>Click to expand</b></summary>
+
+At the absolute climax of the Eclipse threat, you will face the **World Eater**—a colossal, 6-kilometer long Pyramid dreadnought built entirely of Avorion.
+
+### Mechanics
+- **Invulnerability Tethers:** Upon reaching **50%** and **25%** Hull, the World Eater becomes completely invulnerable and spawns heavily shielded Tethers in orbit. These Tethers rapidly regenerate the boss's shields. You must destroy all Tethers to drop the invulnerability phase.
+- **Nemesis Protocol:** The World Eater dynamically analyzes incoming damage. Whichever damage type (Physical, Plasma, Antimatter, Electric) you rely on the most will trigger the Nemesis Protocol, granting the boss **90% absolute immunity** to that specific element. You must diversify your fleet's weaponry.
+- **World-Breaker Laser:** The boss is equipped with a devastating axial laser specifically designed to siege. It deals astronomical damage and will instantly vaporize any space station it targets.
+- **Dark Matter Aura (Enrage):** Upon dropping to **35% Hull**, the World Eater enters its Enrage phase, projecting a 15km sector-wide Dark Matter Aura that continuously drains Hull integrity from all hostile ships caught within it.
 </details>
 
 ---
@@ -157,10 +182,14 @@ Crafting Ascendant-tier gear and decrypting datacores is extraordinarily expensi
 - **💰 Base Crafting Cost:** Scales up to `300,000,000` Credits, `3,000,000` Avorion, and 25-50 **Ascendant Matter**.
 - 📈 **Global Ascendancy Matrix:** You can submit **Eclipse Datacores** (dropped by Eclipse Juggernauts) to the Forge. Decrypting a datacore permanently raises your Global Ascendancy Tier, granting a stacking `+15%` Shields, `+20%` Shield Recharge, and `+10%` Hyperspace Cooldown to all ships in your fleet!
 - 🙏 **The Sacrifice System:** When initiating a craft, you must sacrifice existing **Legendary** or **Exotic** subsystems as Catalysts.
-  - `1x Legendary` = **20%** success rate.
-  - `1x Exotic` = **10%** success rate.
-  - `5x Legendary` = **100%** success rate.
-- 💔 **Failure:** If the craft fails, the sacrificed subsystems and raw materials are destroyed, but you receive **"Ascendant Scrap"** which is highly sought after and can be sold to underground tech brokers for massive profit.
+    - `1x Legendary` = **20%** success rate.
+    - `1x Exotic` = **10%** success rate.
+    - **Ascendant Scrap:** If you cannot reach 100% success rate, the Forge will automatically consume Ascendant Scrap from your ship's cargo hold to bridge the gap. Each Ascendant Scrap adds **+2%** to the success rate.
+  - 💥 **War Heat Bonuses:** If *Cosmic War* is installed, your faction's War Heat is added as a massive multiplier to the weapon's damage (up to a **10.0x cap**) upon claiming it!
+    - ⚔️ **New Subsystems:** The Forge can synthesize the **Ascendant Swarm Nexus** (massively boosts Production Capacity and Fighter Squadrons) and the **Ascendant Void-Drill** (boosts Transporter Range, Loot Range, and Generator Energy)!
+    - 🦾 **Ascendant Neural Implants:** You can now craft and equip the legendary Ascendant Neural Implant subsystem, which transforms your ship into a biomechanical dreadnought (scaling massive stats like jump reach, fighters, and turrets while injecting extreme velocity).
+    - 🧨 **Titan Coaxial Superweapons:** Players can forge the **Ascendant World-Breaker**, a massively devastating coaxial laser superweapon capable of 250,000 continuous damage.
+  - 💔 **Failure:** If the craft fails, the sacrificed subsystems and raw materials are destroyed, but you receive **"Ascendant Scrap"** which is highly sought after and can be sold to underground tech brokers for massive profit.
 
 ### ✨ Ascendant Subsystem Stats
 Ascendant subsystems are categorized as a new rarity tier (`Ascendant`) with custom purple/gold UI text. They are hardcoded to provide **50% greater baseline stats** than the maximum possible roll of a vanilla Legendary.
@@ -175,7 +204,15 @@ Ascendant subsystems are categorized as a new rarity tier (`Ascendant`) with cus
 ### 🏭 Resource Procurement & Factory Overdrive
 To fuel the Ascendancy Forge, you will need massive quantities of **Ascendant Matter**.
 - **Loot Source:** Ascendant Matter is a highly condensed energy resource found only within the dark reactors of Eclipse vessels. Destroying normal Eclipse ships has a chance to drop small quantities, while obliterating the World-Eater guarantees massive yields.
-- **Factory Overdrive:** As a late-game economic sink, players can approach any factory they own and interact with it to feed it **50 Ascendant Matter**. This activates "Ascendant Overdrive", **tripling (3.0x)** the station's production capacity for 1 real-time hour!
+  - **Factory Overdrive:** As a late-game economic sink, players can approach any factory they own and interact with it to feed it **50 Ascendant Matter**. This activates "Ascendant Overdrive", **tripling (3.0x)** the station's production capacity for 1 real-time hour!
+</details>
+
+---
+
+## 🌌 The Dark Sector
+<details>
+<summary><b>Click to expand</b></summary>
+Uncharted sectors inside the Galactic Core (distance to center < 150) now have a 20% chance to instantly spawn as horrifying, Dark Matter Fog-choked "Dark Sectors". These sectors are permanently suffocated in an atmospheric hazard and heavily guarded by Eclipse Citadels surrounded by massive Dreadnought fleets. Dive in if you dare!
 </details>
 
 ---
@@ -197,3 +234,12 @@ Cosmic Ascendancy leverages the APIs of the other Cosmic mods to create a deeply
 ### Rift DLC Interoperability
 - **Rift Spillage:** Eclipse Invasions now have a **10% chance** to destabilize local space, tearing a massive subspace rift that drains sector shields. You must destroy the **Eclipse Rift Stabilizer** to close the tear and end the hazard.
 </details>
+
+
+### Dark Sectors
+* Deep within the Galactic Core (distance < 150), un-generated sectors have a 20% chance of spawning as **Dark Sectors**.
+* These sectors are encased in environmental **Dark Matter Fog** and feature Eclipse Citadels guarded by Juggernauts.
+
+### Ascendant Neural Implants & Titan Weaponry
+* **Ascendant Neural Implant:** A ship subsystem crafted at the Forge that massively scales ship stats (Jump Reach, Fighter Squadrons, Armed Turrets, Velocity). Simulates a heavily augmented captain.
+* **Ascendant World-Breaker:** A Titan-Class Coaxial weapon dealing 250,000 base DPS, crafted at the Forge.
