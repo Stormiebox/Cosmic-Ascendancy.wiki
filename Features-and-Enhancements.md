@@ -1,6 +1,6 @@
 # 🚀 Cosmic Ascendancy - The Official Wiki & Deep Dive
 
-*Current Version: v1.0.2*
+*Current Version: v1.0.0 (Unreleased)*
 
 Welcome to the **Cosmic Ascendancy** official wiki! This document contains the full, exhaustive breakdown of the mod's mechanics, complete with hard statistics, generation rules, and crafting math.
 
