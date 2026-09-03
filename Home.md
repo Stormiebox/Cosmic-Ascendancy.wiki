@@ -1,4 +1,4 @@
-<img width="1200" height="400" alt="GitHubWiki_CA_Thumb2" src="https://github.com/user-attachments/assets/e9c3554c-54be-4f05-a1b9-f77ca7794468" />
+<img width="1200" height="400" alt="GitHubWiki_CA_Thumb" src="https://github.com/user-attachments/assets/35f97644-be3a-4f42-8351-60bb60cd07a5" />
 
 # Welcome to the Cosmic Ascendancy Wiki
 
