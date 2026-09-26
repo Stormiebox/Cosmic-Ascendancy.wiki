@@ -1,12 +1,12 @@
 # 🚀 Cosmic Ascendancy - The Official Wiki & Deep Dive
 
-![Version](https://img.shields.io/badge/version-1.8.0-6f42c1?style=flat-square)
+![Version](https://img.shields.io/badge/version-2.0.0-6f42c1?style=flat-square)
 ![Avorion](https://img.shields.io/badge/Avorion-2.5.13-2f81f7?style=flat-square)
 
 Welcome to the **Cosmic Ascendancy** official wiki. This document is the full, exhaustive breakdown of the mod's mechanics: hard statistics, generation rules, and crafting math.
 
 > [!TIP]
-> If you just want a friendly tour of what the mod does, read [`Player Guide`](https://github.com/Stormiebox/Cosmic-Ascendancy/wiki/Player-Guide) instead, or [`Ascendancy Lorebook`](https://github.com/Stormiebox/Cosmic-Ascendancy/wiki/Cosmic-Ascendancy-Lorebook) for the story. See [`Cosmic Ascendancy Home Page`](https://github.com/Stormiebox/Cosmic-Ascendancy) for installation.
+> If you just want a friendly tour of what the mod does, read [`PLAYER_GUIDE.md`](PLAYER_GUIDE.md) instead, or [`Ascendancy_Lore.md`](Ascendancy_Lore.md) for the story. See [`README.md`](README.md) for installation.
 
 ---
 
@@ -19,6 +19,7 @@ Welcome to the **Cosmic Ascendancy** official wiki. This document is the full, e
 - [🚨 The World-Eater Doomsday Event](#-the-world-eater-doomsday-event)
 - [🏰 Eclipse Citadels](#-eclipse-citadels)
 - [🗼 The Ascendancy Beacon](#-the-ascendancy-beacon)
+- [🛡️ The Ascendant Gateway](#-the-ascendant-gateway)
 - [🗺️ Dynamic Faction Expansion](#-dynamic-faction-expansion)
 - [🌌 The Dark Sector](#-the-dark-sector)
 - [🛠️ The Ascendancy Forge (Crafting & Math)](#-the-ascendancy-forge-crafting--math)
@@ -51,8 +52,9 @@ Defeating the Wormhole Guardian and unleashing The Eclipse triggers a scripted e
 - **Priority Mail Dispatch:** Rather than teleporting to your location, Aegis dispatches an urgent in-game Priority Mail with secure rendezvous coordinates.
 - **Isolated Rendezvous & Boss Spawns:** Every Aegis debrief and major story boss (Vanguard, Citadel Prototype, World-Eater) spawns in a safely isolated, "Empty" sector, so a world-ending fight can't land on top of a friendly AI faction's capital. The search radius is clamped between 5 and 30 jumps and respects the Galactic Barrier. Aegis herself is invincible and non-dockable.
 - **5-Mission Campaign, Plus an Intro:** An initial contact stage (Aegis reaching out after the Guardian's death) leads into a 5-part campaign: The Seal is Broken, The Vanguard, Forging the Defense, The Citadel Threat, and The World-Eater. Together they cover the lore behind The Eclipse, the location of the Ascendancy Forge, and the escalating Citadel and World-Eater threats.
-- **Dynamic Reward Payouts:** The dialogue tree tracks your mission-phase flags to prevent sequence breaking. Debriefing a major objective with Aegis pays out credits (scaling from 2.5M up to 25M) and high-tier subsystem or turret drops (up to Exotic and Legendary rarity) directly into your inventory.
-- **Multiplayer Sector Scaling:** On a multiplayer server, Aegis doesn't despawn the instant one player accepts a mission. A dedicated despawn script keeps her in the rendezvous sector until the last player leaves, so an entire alliance can each talk to her, receive their own rewards, and pick up the quest independently.
+- **Receipted Reward Payouts:** Debriefing a major objective with Aegis pays credits (scaling from 2.5M up to 25M) and high-tier subsystem or turret drops. Each payout has a deterministic per-player, per-chapter receipt, so repeated dialogue and callbacks converge without duplicating a proven reward.
+- **Per-Player Campaign Ownership:** Chapter, phase, coordinates, mission attachment, completion, and rewards belong to the individual player even in an alliance. Aegis remains available for the group, and players may share combat, but each player advances and earns rewards independently.
+- **Recovery Instead of Guessing:** Coordinates and the next phase are stored before mail or mission attachment. A restart resumes only when the outcome is provable; an ambiguous attachment or reward window enters administrator-visible repair.
 </details>
 
 ---
@@ -79,11 +81,10 @@ Five class-specific mechanics set the Eclipse apart from a generic AI faction:
 - **Singularity Implosion (the same command-class ships listed above):** On death, their reactor collapses. After a 3-second windup that pulls nearby ships toward the epicenter, it detonates for 15% of every non-allied target's max hull as true damage within 15km.
 
 ### ⚔️ Invasion Mechanics & Threat Escalation
-The Eclipse dynamically targets sectors with high player or AI faction value.
-1.  **Personal Ambushes:** Every 25-45 minutes, there is a 40% chance an elite Eclipse strike team personally ambushes the player's current sector.
-2.  **Scouting Phase:** Small, fast Eclipse Interceptors arrive first. Left alive for 5 minutes, they broadcast a beacon.
-3.  **Assault Phase:** Once the beacon is active, a full invasion fleet warps in (typically 1 Dreadnought, 3 Cruisers, and 5-8 Corvettes).
-4.  **Eradication:** Eclipse fleets prioritize destroying stations. Destroyed AI stations permanently reduce local economic output; destroyed player stations are gone for good.
+Once the Eclipse is fully awake, its aggression runs on a **threat meter** that fills while players are online: a base of 300 per minute, plus 20 per minute for every sector it holds. The Eclipse acts each time the meter reaches 10,000 (about every 33 minutes with no holdings, faster the more it conquers). While a Citadel Suppression Field is active, it does nothing when the meter fills. Each time it acts:
+1.  **Personal Ambushes:** Every online player without an active Ascendant Ward rolls a 40% chance of an ambush, rising with their Eclipse kill score (see "Eclipse Remembers"). A warning sequence plays, and about two minutes later an elite strike team warps into the player's current sector: one Harbinger, three heavy-class ships, and four light-class ships, with a 10% chance of a Rift Stabilizer.
+2.  **Expansion:** The Eclipse picks a target sector (see "Territorial Conquest"), which is a 40% Conquest or a 60% Annihilation.
+3.  **Eradication:** An Annihilation is queued and carried out when a player next enters the sector. Every AI-faction station and ship there is deleted, and the sector is left under Dark Matter Fog and a rift hazard with an Eclipse Obliterator standing guard. Player- and alliance-owned stations and ships are never deleted by it.
 
 ### 🌌 Territorial Conquest
 The Eclipse's first foothold always appears near the galactic core, the same point their rupture tore open. From there, territory spreads outward toward the rim: 70% of expansion steps bias outward from the core relative to the sector they're spreading from (with perpendicular jitter so the frontier isn't a perfect ring), and the remaining 30% is fully random, filling in behind the advancing edge. Each conquered sector rolls a 40% chance of **Conquest** (a contested siege, if Cosmic War is installed) against a 60% chance of outright **Annihilation** (a total wipe).
@@ -119,7 +120,7 @@ awakening chain -- no new setup required on an existing save.
 Every Eclipse ship you personally destroy raises your own kill score. The higher it climbs, the
 more the Eclipse targets you specifically: Personal Ambush chance rises from a 40% base up to 85%,
 and the escort fleet gains up to 4 additional heavy-class ships. This is what's actually behind
-the "Every 25-45 minutes, 40% chance" framing elsewhere in this document -- that's the floor, not
+the 40% Personal Ambush chance described under Invasion Mechanics -- that's the floor, not
 the whole picture.
 
 ### 🎼 The Choir
@@ -195,7 +196,7 @@ If you'd rather face the ultimate threat on your own terms, you can summon it di
 <details>
 <summary><b>Click to expand</b></summary>
 
-When an invasion overwhelmingly succeeds, the Eclipse permanently occupies the sector and constructs a **Citadel**. Its garrison and orbital escorts are drawn from the same combat classes described above, so the abilities below are the same mechanics documented in the Eclipse Crisis Deep Dive, not separate ones.
+Eclipse **Citadels** stand in Dark Sectors and in Eclipse Strongholds, and one is the target of the fourth campaign mission. Its garrison and orbital escorts are drawn from the same combat classes described above, so the abilities below are the same mechanics documented in the Eclipse Crisis Deep Dive, not separate ones.
 
 ### ⚔️ Eclipse Combat Classes & Abilities
 - **Void Siphons (Carriers, Cruisers, Dreadnoughts, Juggernauts, Harbingers):** A 10km draining field. Ships caught inside it have their shields drained first, then their hull once shields are down, healing the Siphon for a share of what it drains.
@@ -206,7 +207,7 @@ When an invasion overwhelmingly succeeds, the Eclipse permanently occupies the s
 ### ⚙️ Mechanics
 - 🚫 **The Lockdown Matrix:** Citadels generate a sector-wide interdiction field. Ships can't jump out of a Citadel sector until the Citadel is destroyed.
 - 💣 **Siege Scale:** Citadels have `200,000,000` base HP (scaling with difficulty) and are surrounded by 4 orbital defense platforms.
-- 💰 **Loot & Rewards:** Destroying a Citadel guarantees 1-3 Legendary subsystems, large quantities of Avorion ore, and unique crafting materials for the Ascendancy Forge.
+- 💰 **Loot & Rewards:** Destroying a Citadel drops 100-250 Ascendant Matter, 3-5 Eclipse Datacores, and 8-12 Legendary turrets and 8-12 Legendary subsystems into the sector.
 - ⏳ **Suppression Field:** Destroying a Citadel halts all Eclipse invasions galaxy-wide for a base of 6 real-time hours, plus 2 more hours for every 10 sectors the Eclipse currently holds.
 - 🕊️ **Territorial Liberation:** Beyond pausing the advance, the Citadel's own sector and any Eclipse-held territory within a 15-sector radius of it are reclaimed outright, rolling their frontier back rather than just buying time.
 </details>
@@ -220,13 +221,29 @@ When an invasion overwhelmingly succeeds, the Eclipse permanently occupies the s
 Players can construct the ultimate megastructure to anchor their empire: the **Ascendancy Beacon**.
 
 ### ⚙️ Mechanics
-- 🌍 **Permanent Sector Simulation:** A sector containing an active Ascendancy Beacon is simulated 24/7, even with no players online.
-- ✨ **Global Buffs:** The Beacon applies a permanent stat multiplier to every ship in the player's fleet, galaxy-wide.
+- 🌍 **Renewable Sector Leases:** Active Beacons renew 90-second keepalive leases. Restart reconciliation processes claims in bounded batches, verifies the entity before restoring a lease, and removes stale claims.
+- ✨ **Derived Fleet Bonus:** A faction may operate at most three active Beacons. The highest active tier determines the faction's effective fleet bonus; multiple Beacons do not stack that bonus.
 - 🔺 **Upgrades & Upkeep:** The Beacon upgrades through 5 tiers, each raising the global stat buffs. Higher tiers require continuous upkeep in Credits, Avorion, and Ogonite.
-- 🛡️ **Sanctuary Field (Tier 3+):** Once upgraded to Tier 3 or higher, the Beacon actively repels Eclipse conquest and annihilation attempts within a radius of it: 5 sectors at Tier 3, 8 at Tier 4, and 12 at Tier 5. It stays in effect for as long as the Beacon remains active at that tier, even while its own sector is unloaded.
+- 🛡️ **Sanctuary Field (Tier 3+):** Once upgraded to Tier 3 or higher, the Beacon repels Eclipse conquest and annihilation attempts within a radius of it: 5 sectors at Tier 3, 8 at Tier 4, and 12 at Tier 5. Coverage is the union of all active fields; overlaps do not stack.
 - 💸 **Passive Real-Estate Income:** Beacons automatically tax passing AI-controlled freighters. The toll scales with the passing faction's War Heat; factions actively at war pay a `+50%` premium for safe passage through your capital.
-- 🏦 **Treasury Payouts:** To avoid notification spam, the Beacon stores all collected tolls internally and pays out a single lump sum to your faction every 45 minutes, synced with the upkeep cycle.
+- 🏦 **Independent Accounts:** Each Beacon owns its upkeep and toll treasury, paying its accumulated tolls to the owning faction every 45 minutes alongside its own upkeep cycle.
+- 🛟 **Authority & Recovery:** The server resolves the interacting player and faction, checks ownership and privileges, validates funds, and records each debit transition. Unverifiable interruptions become repair records instead of duplicate charges.
 - 🏗️ **Construction:** Follows Avorion's standard station-building mode. Select `Ascendancy Beacon` if you have it unlocked and the required resources.
+</details>
+
+---
+
+## 🛡️ The Ascendant Gateway
+<details>
+<summary><b>Click to expand</b></summary>
+
+A player-built defense station for the sectors you want held while you are elsewhere.
+
+### ⚙️ Mechanics
+- 🏗️ **Construction:** Follows Avorion's standard station-building mode. Select `Ascendant Gateway` (50,000,000 Credits).
+- 🔎 **Detection:** Every 5 seconds the Gateway scans its sector for ships from any faction its owner's relations with are below -10,000.
+- 🛡️ **Ascendant Guardians:** When hostiles are present and its 2-hour cooldown has elapsed, the Gateway warps in Ascendant Guardians: Ogonite-built warships owned by the Gateway's owner, each with `+200%` Fire Rate and `+300%` Shield Durability. It keeps at most 3 guardians alive. A summon replaces only the ones that were lost, and the cooldown starts once at least one has arrived.
+- 📡 **Loaded Sectors Only:** Like every script, the Gateway acts only while its sector is loaded. A sector held by an Ascendancy Beacon's renewable lease is defended around the clock.
 </details>
 
 ---
@@ -248,12 +265,13 @@ Vanilla Avorion features a static map. With Cosmic Ascendancy, **civilized AI fa
 <details>
 <summary><b>Click to expand</b></summary>
 
-Once the Eclipse is awake, discovering an un-generated sector inside the Galactic Core triggers a probability roll to spawn a **Dark Sector**. The chance scales aggressively toward the core:
-- **5-15%** in the outer galaxy
-- **25%** inside the mid-core (distance to center ≤ 150)
-- **50%** in the deep inner-core (distance to center ≤ 75)
+Once the Eclipse has awakened, the first time a player enters a station-free sector within 150 jumps of the galactic core, there is a 20% chance it becomes a **Dark Sector**.
 
-Dark Sectors are permanently choked in Dark Matter Fog and heavily guarded, with up to 3 Eclipse Citadels surrounded by Dreadnought fleets. Dive in if you dare.
+Dark Sectors are permanently choked in Dark Matter Fog and a rift hazard, and heavily guarded: 1-3 Eclipse Citadels, 2-4 Juggernaut, Artillery, and Phantom fleets, and dense asteroid fields.
+
+### 🏴 Eclipse Strongholds
+Once the Eclipse is fully awake, an ordinary sector rolls once, on a player's first visit, to become an **Eclipse Stronghold**: 50% within 75 jumps of the core, 25% within 150, and 5-15% beyond. A Stronghold holds one Citadel and four defenders.
+
 </details>
 
 ---
@@ -266,20 +284,21 @@ To fight the Eclipse, players must locate and use the Ascendancy Forge to craft 
 
 ### 🔓 Unlock Requirements
 - The Forge is discovered at the climax of the main storyline.
-- Decrypt your first **Eclipse Datacore** at the Forge to power it on. The same action that raises your Global Ascendancy Tier permanently unlocks Forge access for your account, so no separate activation step exists.
+- Decrypt your first **Eclipse Datacore** at the Forge to power it on. Decryption unlocks Forge access; Beacon registry state, not Datacore count, determines the owning faction's effective fleet bonus.
 
-### 📈 Crafting Formula & Global Ascendancy
-Crafting Ascendant-tier gear and decrypting datacores is extraordinarily expensive, to balance its extreme power.
+### 📈 Crafting Formula & Order Recovery
+Crafting Ascendant gear is extraordinarily expensive, to balance its extreme power. Forged weapons and subsystems are **Legendary** rarity. "Ascendant" is part of their names and flavor, not a rarity tier.
 
-- **💰 Base Crafting Cost:** Scales up to `300,000,000` Credits, `3,000,000` Avorion, and 25-50 Ascendant Matter.
+- **💰 Base Crafting Cost:** Credits and ores scale with the Forge's proximity to the galactic core, from `50,000,000` Credits and `500,000` Avorion at the rim up to `300,000,000` Credits and `3,000,000` Avorion at the center (plus a matching spread of the other ores). Each order also costs 25-50 Ascendant Matter, rolled once per order and stored on it. The ship's cargo hold must hold 50 Ascendant Matter to start one.
 - ⏱️ **Crafting Time:** 24 real-time hours per weapon or subsystem, processed asynchronously so it continues while you're offline or the server restarts.
-- 📈 **Global Ascendancy Matrix:** Submit **Eclipse Datacores** (dropped by Eclipse Juggernauts) to the Forge. Each decrypted datacore permanently raises your Global Ascendancy Tier, stacking `+15%` Shields, `+20%` Shield Recharge, and `+10%` Hyperspace Cooldown across your entire fleet.
+- 🧾 **Immutable Order Snapshot:** The server resolves recipes from a fixed catalog and freezes the owner, requester, costs, sacrifices, weapon type, seed, success roll, intended output, and timestamps before work begins. The Forge supports one active order.
 - 🙏 **The Sacrifice System:** Initiating a craft requires sacrificing existing Legendary or Exotic subsystems as catalysts.
   - `1x Legendary` = **20%** success rate.
   - `1x Exotic` = **10%** success rate.
   - **Ascendant Scrap:** Short of 100% success rate, the Forge automatically consumes Ascendant Scrap from your cargo hold to bridge the gap. Each unit adds **+2%** to the success rate.
-- 💥 **War Heat Bonuses:** If *Cosmic War* is installed, your faction's War Heat is added as a multiplier to the weapon's damage on claiming it, capped at **10.0x**.
+- 💥 **Wartime Scaling:** Forge output uses Cosmic Vault's galaxy-wide hostility index rather than a player or faction heat snapshot, capped at **10.0x**.
 - 💔 **Failure:** A failed craft destroys the sacrificed subsystems and raw materials, but yields Ascendant Scrap, which can be sold to underground tech brokers or fed back into a future attempt.
+- 🛟 **Debit and Claim Protocol:** Costs are recorded as prepared before debit; completed work is recorded as prepared before item insertion. Any authorized member of the owning faction may claim into that faction's inventory. If a restart makes a charge or delivery impossible to prove, the order enters repair and is not repeated automatically.
 
 ### ⚔️ New Subsystems
 - **Ascendant Swarm Nexus:** Boosts Production Capacity and fighter squadron count.
@@ -288,14 +307,13 @@ Crafting Ascendant-tier gear and decrypting datacores is extraordinarily expensi
 - **Ascendant World-Breaker:** A Titan-Class coaxial superweapon capable of 250,000 continuous damage.
 
 ### ✨ Ascendant Subsystem Stats
-Ascendant subsystems form a new rarity tier (`Ascendant`) with purple/gold UI text, hardcoded to provide 50% greater baseline stats than the maximum possible roll of a vanilla Legendary.
+"Ascendant" is a naming and flavor theme, not a rarity tier: every forged weapon and subsystem is **Legendary**. Each subsystem's bonuses are fixed by the mod instead of rolled from rarity. The "Living Relic" subsystems (Slipstream Core, War-Drive, Aegis Matrix, Swarm Nexus, Void-Drill, Omni-Sensor) also multiply their listed bonuses by a factor that grows with core proximity and War Heat.
 
-#### Example: The Ascendant Shield Booster
-- *Vanilla Legendary Max:* `+60%` Shield Durability.
-- *Ascendant Variant:* `+90%` Shield Durability, `+15%` Recharge Rate, and immunity to EMP damage.
+#### Example: The Ascendant Aegis Matrix
+- `+500%` Shield Durability and `+300%` Shield Recharge, multiplied by the Living Relic factor.
 
-#### Example: The Ascendant Core Processor
-- *Ascendant Variant:* `+15` Arbitrary Turrets, `+15` Armed Turrets, `+50%` Energy Generation.
+#### Example: The Ascendant War-Drive
+- `+10` Armed Turrets, `+5` Any Turrets, `+200%` Energy Generation, and `+50%` Fire Rate, multiplied by the Living Relic factor.
 
 ### 🏭 Resource Procurement & Factory Overdrive
 The Forge runs on **Ascendant Matter**, a condensed energy resource found only in the dark reactors of Eclipse vessels. Destroying normal Eclipse ships has a chance to drop small quantities; obliterating the World-Eater guarantees a large yield.
@@ -308,7 +326,10 @@ The Forge runs on **Ascendant Matter**, a condensed energy resource found only i
 <details>
 <summary><b>Click to expand</b></summary>
 
-Cosmic Ascendancy is built to require only **Cosmic Vault**, but it recognizes the other Cosmic mods when they're present and deepens the experience with them installed.
+Cosmic Ascendancy declares **Cosmic Vault** directly in its manifest. The Core 4 relationship with
+**Cosmic Overhaul**, **Cosmic War**, and **Cosmic Chronicles** remains enforced through Workshop
+required-item relationships to avoid circular manifest dependencies. Optional integrations are
+guarded when their API is not present.
 
 ### Cosmic Series Integration
 - 📦 **Eclipse Contraband (Overhaul):** Eclipse Tech pays out **3x** at Smuggler's Markets.
@@ -338,6 +359,24 @@ Typing this into chat queries the server and privately prints a full Eclipse Thr
 - **Remnant Escalation:** The current Remnant Tier and confirmed World-Eater/Citadel kill counts.
 - **Citadel Suppression Field:** Remaining time on the invasion suppression caused by destroying an Eclipse Citadel.
 - **World-Eater Grace Period:** Remaining time on the Doomsday pause after a World-Eater event.
+
+The command reads a canonical coordinator snapshot. Legacy flags are migration evidence, not live
+sources of truth.
+
+### `/ascendancyrepair` *(server administrators only)*
+The repair command exposes ambiguous persistent operations without guessing them forward:
+
+```text
+/ascendancyrepair scan [all|galaxy|player <index>|encounters|queues|beacons|forges]
+/ascendancyrepair status [repairId]
+/ascendancyrepair apply <repairId> <resume|retry|mark-complete|reissue|abandon>
+/ascendancyrepair history [repairId]
+```
+
+`scan` is a dry run. It records evidence, affected revisions, and permitted actions under a repair ID.
+`apply` requires server administrator privileges and refuses stale scans whose target revisions changed.
+All applied actions are audited. Rewards that may already have been delivered are never reissued
+without an explicit administrator choice.
 
 </details>
 
